@@ -1,0 +1,11 @@
+method: post
+url: /demo/24/send-sms
+parameters:
+  header:
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/json
+requestBody:
+  type: application/json
+  data: "{\r\n    \"text\": \"hi\",g\r\n}"

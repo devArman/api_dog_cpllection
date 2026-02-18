@@ -1,0 +1,34 @@
+method: post
+url: /v1/documents
+name: Create Document
+parameters:
+  header:
+    - name: Authorization
+      value: Bearer {{token}}
+    - name: Accept
+      value: application/json
+    - name: X-Tenant-Id
+      value: "{{tenantId}}"
+    - name: Content-Type
+      value: application/json
+requestBody:
+  type: application/json
+  data: |-
+    {
+      "title": "Refund Policy",
+      "content": "Our refund policy allows returns within 30 days of purchase.",
+      "tags": ["policy", "refund"]
+    }
+postProcessors:
+  - id: post_ULuo2CXY
+    type: customScript
+    data: |-
+      // Store document ID from response
+      try {
+        const json = pm.response.json();
+        if (json && json.data && json.data.id) {
+          pm.collectionVariables.set('kbDocumentId', json.data.id);
+        }
+      } catch (e) {}
+    defaultEnable: true
+    enable: true

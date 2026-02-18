@@ -1,0 +1,34 @@
+method: post
+url: /v1/auth/register
+name: Register (creates tenant + user)
+parameters:
+  header:
+    - name: Content-Type
+      value: application/json
+    - name: Accept
+      value: application/json
+requestBody:
+  type: application/json
+  data: |-
+    {
+      "name": "Arman",
+      "email": "armanf@test.com",
+      "password": "password123",
+      "password_confirmation": "password123"
+    }
+postProcessors:
+  - id: post_z-ce7dRD
+    type: customScript
+    data: |-
+      // Store tenant_id and token from registration response
+      try {
+        const json = pm.response.json();
+        if (json && json.tenant_id) {
+          pm.collectionVariables.set('tenantId', json.tenant_id);
+        }
+        if (json && json.token) {
+          pm.collectionVariables.set('token', json.token);
+        }
+      } catch (e) {}
+    defaultEnable: true
+    enable: true

@@ -1,0 +1,13 @@
+method: post
+url: /demo/create
+requestBody:
+  type: application/json
+  data: "{\r
+
+    \    \"name\": \"Jhon\",\r
+
+    \    \"visitor_id\": 87945646542654156,\r
+
+    \    \"system_prompt\": \"test prompt\"\r
+
+    }"

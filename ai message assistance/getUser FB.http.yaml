@@ -1,0 +1,19 @@
+method: get
+url: https://graph.facebook.com/v24.0/560559000481544?access_token={{FB_ACCESS_TOKEN}}
+parameters:
+  query:
+    - name: access_token
+      value: "{{FB_ACCESS_TOKEN}}"
+auth:
+  type: noauth
+  bearer:
+    token: IGAAKNTse3ZAvVBZAGFtUHhmV2pkeDlLdnVKNVZAacXFPMmpsV0tuY29xWG9WMXVrZAkRVR2tndHJ2eUtYak5Xd185MC0yeHhyV2FpTUdsT0FBUk1XOFBxa2c5VmpKRmRPTFlUYmxMTDRudFBNRlVlT3pzTWt5c1NoOTRWT0dPUDFZAawZDZD
+  oauth1:
+    in: body
+    signatureMethod: HMAC-SHA1
+    version: "1.0"
+    enableHeaderEncoding: true
+  jwt:
+    algorithm: HS256
+    isSecretBase64Encoded: false
+    addTokenTo: header

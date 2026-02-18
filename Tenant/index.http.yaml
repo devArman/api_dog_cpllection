@@ -1,0 +1,13 @@
+method: get
+url: /v1/tenants
+name: Me
+parameters:
+  header:
+    - name: Accept
+      value: application/json
+auth:
+  type: bearer
+  apikey:
+    in: header
+  bearer:
+    token: "{{BEARER_TOKEN}}"

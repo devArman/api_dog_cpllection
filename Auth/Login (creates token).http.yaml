@@ -1,0 +1,31 @@
+method: post
+url: /auth/login
+name: Login (creates token)
+parameters:
+  header:
+    - name: Content-Type
+      value: application/json
+    - name: Accept
+      value: application/json
+    - name: X-Tenant-Id
+      value: "{{tenantId}}"
+requestBody:
+  type: application/json
+  data: |-
+    {
+      "email": "arman@test.com",
+      "password": "password123"
+    }
+postProcessors:
+  - id: post_-Bj_pUTs
+    type: customScript
+    data: |-
+      // If response contains token, store it in collection variable 'token'
+      try {
+        const json = pm.response.json();
+        if (json && json.token) {
+          pm.collectionVariables.set('token', json.token);
+        }
+      } catch (e) {}
+    defaultEnable: true
+    enable: true

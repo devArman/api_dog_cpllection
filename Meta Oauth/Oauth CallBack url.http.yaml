@@ -1,0 +1,12 @@
+method: get
+url: /meta/oauth/redirect
+parameters:
+  header:
+    - name: Content-Type
+      value: application/json
+requestBody:
+  type: multipart/form-data
+auth:
+  type: bearer
+  bearer:
+    token: 20|LYGvJSIsefceAgX4Jt82PFKAFB44XFss8XuT31zTc344e700

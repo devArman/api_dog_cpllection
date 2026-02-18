@@ -1,0 +1,12 @@
+method: get
+url: /v1/me
+parameters:
+  header:
+    - name: Accept
+      value: application/json
+    - name: Content-Type
+      value: application/json
+auth:
+  type: bearer
+  bearer:
+    token: 7|Nl0l798r9SgY9zqg1q6oliquT2LkI7kiu7iSOGZn20b134f9

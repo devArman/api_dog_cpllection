@@ -1,0 +1,11 @@
+method: get
+url: /v1/conversations
+name: List(0)
+parameters:
+  header:
+    - name: Accept
+      value: application/json
+auth:
+  type: bearer
+  bearer:
+    token: 3|TjIUyfoK04ndyNLeUKLvBNjRbb2NnFp5B0TaBnHk66c4ac9a

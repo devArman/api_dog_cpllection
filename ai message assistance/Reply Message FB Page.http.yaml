@@ -1,0 +1,10 @@
+method: post
+url: https://graph.facebook.com/v24.0/{IG_BUSINESS_ID}/messages
+parameters:
+  path:
+    - name: IG_BUSINESS_ID
+      value: ""
+auth:
+  type: bearer
+  bearer:
+    token: IGAAKNTse3ZAvVBZAGFtUHhmV2pkeDlLdnVKNVZAacXFPMmpsV0tuY29xWG9WMXVrZAkRVR2tndHJ2eUtYak5Xd185MC0yeHhyV2FpTUdsT0FBUk1XOFBxa2c5VmpKRmRPTFlUYmxMTDRudFBNRlVlT3pzTWt5c1NoOTRWT0dPUDFZAawZDZD

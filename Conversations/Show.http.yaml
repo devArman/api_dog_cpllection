@@ -1,0 +1,11 @@
+method: get
+url: "{{baseUrl}}/api/v1/conversations/{{conversationId}}"
+name: Show
+parameters:
+  header:
+    - name: Authorization
+      value: Bearer {{token}}
+    - name: Accept
+      value: application/json
+    - name: X-Tenant-Id
+      value: "{{tenantId}}"

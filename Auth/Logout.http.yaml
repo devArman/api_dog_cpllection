@@ -1,0 +1,15 @@
+method: post
+url: /auth/logout
+name: Logout
+parameters:
+  header:
+    - name: Authorization
+      value: Bearer {{token}}
+    - name: Accept
+      value: application/json
+    - name: X-Tenant-Id
+      value: "{{tenantId}}"
+auth:
+  type: bearer
+  bearer:
+    token: 6|DO2yiJn3GoQ8iGk1MyCz7K3UJb49uqWHJRHxCSt31fb61f56

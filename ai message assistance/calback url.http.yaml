@@ -1,0 +1,15 @@
+method: get
+url: https://ai-backend.erasofts.com/api/meta/webhook
+requestBody:
+  type: application/json
+  data: "{\r
+
+    \  \"hub_verify_token\":
+    \"ZM1H46aXccHC9Ilvev2m17JmknExQFNF9lxagAxbDiPqj6x9sP5IaHgJAhF7EWxwlFBmP5t9J\
+    yPg2HDkEmwmHcu7svxYejYPL6cpwFFQuMGexiI0irSEEK8R\",\r
+
+    \  \"hub_mode\": \"subscribe\",\r
+
+    \  \"hub_challenge\": \"good\"\r
+
+    }"

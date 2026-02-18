@@ -1,0 +1,21 @@
+method: get
+url: https://graph.instagram.com/17841479857129801?access_token={{ig_access_token}}&fields=id,name
+parameters:
+  query:
+    - name: access_token
+      value: "{{ig_access_token}}"
+    - name: fields
+      value: id,name
+auth:
+  type: noauth
+  bearer:
+    token: IGAAKNTse3ZAvVBZAGFtUHhmV2pkeDlLdnVKNVZAacXFPMmpsV0tuY29xWG9WMXVrZAkRVR2tndHJ2eUtYak5Xd185MC0yeHhyV2FpTUdsT0FBUk1XOFBxa2c5VmpKRmRPTFlUYmxMTDRudFBNRlVlT3pzTWt5c1NoOTRWT0dPUDFZAawZDZD
+  oauth1:
+    in: body
+    signatureMethod: HMAC-SHA1
+    version: "1.0"
+    enableHeaderEncoding: true
+  jwt:
+    algorithm: HS256
+    isSecretBase64Encoded: false
+    addTokenTo: header
